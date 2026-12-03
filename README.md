@@ -40,9 +40,21 @@ Gosto de construir aplicações práticas, organizadas e direto ao ponto — tra
 
 <br>
 
-### Contribuições em open source
+### Open source
 
-- **[Garimpo](https://github.com/matheusmongarde/garimpo)**: sistema de prospecção de clientes para quem vende serviços a negócios locais (Next.js, TypeScript, Prisma). Diagnostiquei e propus a correção do filtro "só sem site" e do timeout da busca no Google Maps ([issue #10](https://github.com/matheusmongarde/garimpo/issues/10) e [PR #11](https://github.com/matheusmongarde/garimpo/pull/11)). A correção foi incorporada na v0.3 ([PR #12](https://github.com/matheusmongarde/garimpo/pull/12)), com meu nome nos agradecimentos.
+Gosto de contribuir na comunidade open source: gosto de usar, estudar e melhorar projetos abertos, aqui está alguns projetos que colaboro/colaborei.
+
+<table>
+  <tr>
+    <td width="72" align="center">
+      <a href="https://github.com/matheusmongarde/garimpo"><img src="https://raw.githubusercontent.com/matheusmongarde/garimpo/main/public/simbolo.svg" width="56" alt="Logo do Garimpo" /></a>
+    </td>
+    <td>
+      <a href="https://github.com/matheusmongarde/garimpo"><b>Garimpo</b></a>: sistema de prospecção de clientes para quem vende serviços a negócios locais (Next.js, TypeScript, Prisma).<br>
+      <sub>Diagnostiquei e propus a correção do filtro "só sem site" e do timeout da busca no Google Maps (<a href="https://github.com/matheusmongarde/garimpo/issues/10">issue #10</a> e <a href="https://github.com/matheusmongarde/garimpo/pull/11">PR #11</a>), incorporada na v0.3 (<a href="https://github.com/matheusmongarde/garimpo/pull/12">PR #12</a>) com meu nome nos agradecimentos.</sub>
+    </td>
+  </tr>
+</table>
 
 <br>
 
