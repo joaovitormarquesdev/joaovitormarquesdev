@@ -57,27 +57,3 @@ Gosto de contribuir na comunidade open source: gosto de usar, estudar e melhorar
 </table>
 
 <br>
-
-### Atividade no GitHub
-
-<div align="center">
-
-<img
-  height="165"
-  src="https://github-readme-stats.tuhidulhossain.com/api/stats?username=joaovitormarquesdev&show_icons=true&theme=tokyonight&hide_border=true"
-  alt="Estatísticas do GitHub"
-/>
-<img
-  height="165"
-  src="https://github-readme-stats.tuhidulhossain.com/api/top-langs?username=joaovitormarquesdev&layout=compact&theme=tokyonight&hide_border=true"
-  alt="Linguagens mais utilizadas"
-/>
-
-<br><br>
-
-<img
-  src="https://github-readme-streak-stats.herokuapp.com/?user=joaovitormarquesdev&theme=tokyonight&hide_border=true&locale=pt_BR"
-  alt="Sequência de contribuições"
-/>
-
-</div>
