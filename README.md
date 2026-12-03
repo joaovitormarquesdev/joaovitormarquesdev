@@ -1,42 +1,36 @@
+<div align="right">
+  <sub>📍 Mato Grosso</sub>
+</div>
+
 <div align="center">
 
-# Olá, seja bem-vindo! 👋
+# João Vitor Marques
 
-Eu sou **João Vitor Marques**.
-
-Analista de TI com atuação em órgãos públicos, estudante de **Sistemas para Internet** no IFTO e entusiasta de desenvolvimento web e infraestrutura.
-
-**Infraestrutura · Desenvolvimento · Sistemas**
+**Desenvolvimento Web & Infraestrutura de TI**
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/eujoaovvitormarques)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaovitormarques447@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joaovitormarquesdev)
-
-<sub>📍 Palmas, Tocantins — Brasil</sub>
+<a href="https://linkedin.com/in/eujoaovvitormarques">
+  <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="38" alt="LinkedIn" />
+</a>
+&nbsp;&nbsp;
+<a href="mailto:joaovitormarques447@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="38" alt="Gmail" />
+</a>
 
 </div>
 
 <br>
 
-## Sobre mim
+### Sobre mim
 
-Gosto de unir **infraestrutura, suporte e desenvolvimento** para construir soluções práticas, organizadas e úteis no mundo real.
+Sou estudante de **Sistemas para Internet** e atuo na área de tecnologia combinando experiência em **suporte e infraestrutura de TI** com **desenvolvimento web**.
 
-Hoje minha rotina passa por **gestão de serviços de TI (ITSM), suporte técnico e desenvolvimento web**, incluindo projetos como o **gestao-ti**, focado em rastreabilidade e ciclo de vida de ativos de TI.
-
-E também sou um grande fã dos **ThinkPads** — confiabilidade clássica dentro e fora do terminal (especialmente no meu **ThinkPad L14 Gen 3**).
-
-<div align="center">
-
-<img src="./assets/thinkpad-l14-gen3.png" alt="Lenovo ThinkPad L14 Gen 3" width="320" />
-
-</div>
+Gosto de construir aplicações práticas, organizadas e direto ao ponto — trabalhando principalmente com o ecossistema **JavaScript/TypeScript**, bancos de dados leves como **SQLite** e ambientes **Linux**.
 
 <br>
 
-## Tecnologias
+### Tecnologias
 
 <div align="center">
 
@@ -46,37 +40,26 @@ E também sou um grande fã dos **ThinkPads** — confiabilidade clássica dentr
 
 <br>
 
-## GitHub
+### Atividade no GitHub
 
 <div align="center">
 
 <img
-  height="170"
-  src="https://github-readme-stats.tuhidulhossain.com/api/stats?username=joaovitormarquesdev&show_icons=true&theme=github_dark"
+  height="165"
+  src="https://github-readme-stats.tuhidulhossain.com/api/stats?username=joaovitormarquesdev&show_icons=true&theme=tokyonight&hide_border=true"
   alt="Estatísticas do GitHub"
 />
-
 <img
-  height="170"
-  src="https://github-readme-stats.tuhidulhossain.com/api/top-langs?username=joaovitormarquesdev&layout=compact&theme=github_dark"
+  height="165"
+  src="https://github-readme-stats.tuhidulhossain.com/api/top-langs?username=joaovitormarquesdev&layout=compact&theme=tokyonight&hide_border=true"
   alt="Linguagens mais utilizadas"
 />
 
 <br><br>
 
 <img
-  src="https://github-readme-streak-stats.herokuapp.com/?user=joaovitormarquesdev&theme=github-dark-blue&hide_border=true&locale=pt_BR"
+  src="https://github-readme-streak-stats.herokuapp.com/?user=joaovitormarquesdev&theme=tokyonight&hide_border=true&locale=pt_BR"
   alt="Sequência de contribuições"
 />
-
-</div>
-
-<br>
-
----
-
-<div align="center">
-
-<sub>Infraestrutura para sustentar. Software para evoluir.</sub>
 
 </div>
