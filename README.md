@@ -44,25 +44,14 @@ Gosto de construir aplicações práticas, organizadas e direto ao ponto — tra
 
 Gosto de contribuir na comunidade open source: gosto de usar, estudar e melhorar projetos abertos, aqui estão alguns projetos meus e outros em que colaboro/colaborei.
 
-<table>
-  <tr>
-    <td width="72" align="center">
-      <a href="https://github.com/joaovitormarquesdev/discord-tracker"><img src="https://raw.githubusercontent.com/joaovitormarquesdev/discord-tracker/main/docs/logo.png" width="56" alt="Logo do Discord Tracker" /></a>
-    </td>
-    <td>
-      <a href="https://github.com/joaovitormarquesdev/discord-tracker"><b>Discord Tracker</b></a>: programa leve para Windows que compartilha no Discord o que você está fazendo, pela janela em foco, sem token e sem bot (Go).<br>
-      <sub>Projeto meu, open source (MIT): fica na bandeja, usa ~28 MB de RAM e tem regras para dezenas de apps, com status manual e botão no perfil.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="72" align="center">
-      <a href="https://github.com/matheusmongarde/garimpo"><img src="https://raw.githubusercontent.com/matheusmongarde/garimpo/main/public/simbolo.svg" width="56" alt="Logo do Garimpo" /></a>
-    </td>
-    <td>
-      <a href="https://github.com/matheusmongarde/garimpo"><b>Garimpo</b></a>: sistema de prospecção de clientes para quem vende serviços a negócios locais (Next.js, TypeScript, Prisma).<br>
-      <sub>Diagnostiquei e propus a correção do filtro "só sem site" e do timeout da busca no Google Maps (<a href="https://github.com/matheusmongarde/garimpo/issues/10">issue #10</a> e <a href="https://github.com/matheusmongarde/garimpo/pull/11">PR #11</a>), incorporada na v0.3 (<a href="https://github.com/matheusmongarde/garimpo/pull/12">PR #12</a>) com meu nome nos agradecimentos.</sub>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/joaovitormarquesdev/discord-tracker"><img src="https://raw.githubusercontent.com/joaovitormarquesdev/discord-tracker/main/docs/logo.png" width="56" align="left" hspace="14" alt="Logo do Discord Tracker" /></a>
+<a href="https://github.com/joaovitormarquesdev/discord-tracker"><b>Discord Tracker</b></a>: programa leve para Windows que compartilha no Discord o que você está fazendo, pela janela em foco, sem token e sem bot (Go).<br>
+<sub>Projeto meu, open source (MIT): fica na bandeja, usa ~28 MB de RAM e tem regras para dezenas de apps, com status manual e botão no perfil.</sub>
+<br clear="left">
+
+<a href="https://github.com/matheusmongarde/garimpo"><img src="https://raw.githubusercontent.com/matheusmongarde/garimpo/main/public/simbolo.svg" width="56" align="left" hspace="14" alt="Logo do Garimpo" /></a>
+<a href="https://github.com/matheusmongarde/garimpo"><b>Garimpo</b></a>: sistema de prospecção de clientes para quem vende serviços a negócios locais (Next.js, TypeScript, Prisma).<br>
+<sub>Diagnostiquei e propus a correção do filtro "só sem site" e do timeout da busca no Google Maps (<a href="https://github.com/matheusmongarde/garimpo/issues/10">issue #10</a> e <a href="https://github.com/matheusmongarde/garimpo/pull/11">PR #11</a>), incorporada na v0.3 (<a href="https://github.com/matheusmongarde/garimpo/pull/12">PR #12</a>) com meu nome nos agradecimentos.</sub>
+<br clear="left">
 
 <br>
