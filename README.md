@@ -42,9 +42,18 @@ Gosto de construir aplicações práticas, organizadas e direto ao ponto — tra
 
 ### Open source
 
-Gosto de contribuir na comunidade open source: gosto de usar, estudar e melhorar projetos abertos, aqui está alguns projetos que colaboro/colaborei.
+Gosto de contribuir na comunidade open source: gosto de usar, estudar e melhorar projetos abertos, aqui estão alguns projetos meus e outros em que colaboro/colaborei.
 
 <table>
+  <tr>
+    <td width="72" align="center">
+      <a href="https://github.com/joaovitormarquesdev/discord-tracker"><img src="https://raw.githubusercontent.com/joaovitormarquesdev/discord-tracker/main/docs/logo.png" width="56" alt="Logo do Discord Tracker" /></a>
+    </td>
+    <td>
+      <a href="https://github.com/joaovitormarquesdev/discord-tracker"><b>Discord Tracker</b></a>: programa leve para Windows que compartilha no Discord o que você está fazendo, pela janela em foco, sem token e sem bot (Go).<br>
+      <sub>Projeto meu, open source (MIT): fica na bandeja, usa ~28 MB de RAM e tem regras para dezenas de apps, com status manual e botão no perfil.</sub>
+    </td>
+  </tr>
   <tr>
     <td width="72" align="center">
       <a href="https://github.com/matheusmongarde/garimpo"><img src="https://raw.githubusercontent.com/matheusmongarde/garimpo/main/public/simbolo.svg" width="56" alt="Logo do Garimpo" /></a>
