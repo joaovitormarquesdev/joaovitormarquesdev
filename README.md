@@ -58,6 +58,13 @@ Gosto de contribuir na comunidade open source: gosto de usar, estudar e melhorar
 
 <br>
 
+<a href="https://github.com/joaovitormarquesdev/bancada"><img src="https://raw.githubusercontent.com/joaovitormarquesdev/bancada/main/public/simbolo.svg" width="56" align="left" hspace="14" alt="Logo da Bancada" /></a>
+<a href="https://github.com/joaovitormarquesdev/bancada"><b>Bancada</b></a>: site gratuito de introdução à TI prática para o dia a dia — manutenção de PCs e notebooks, redes, eletrônica básica, comandos e formatação (JavaScript, Three.js, Vite).<br>
+<sub>Projeto meu, open source: junta teoria direta ao ponto, cenas em 3D, simuladores interativos (terminal Windows/Linux, BIOS/UEFI, VLAN, controladora Wi-Fi) e casos reais de diagnóstico para treinar (<a href="https://bancada-three-ebon.vercel.app">site no ar</a>).</sub>
+<br clear="left">
+
+<br>
+
 <a href="https://github.com/matheusmongarde/garimpo"><img src="https://raw.githubusercontent.com/matheusmongarde/garimpo/main/public/simbolo.svg" width="56" align="left" hspace="14" alt="Logo do Garimpo" /></a>
 <a href="https://github.com/matheusmongarde/garimpo"><b>Garimpo</b></a>: sistema de prospecção de clientes para quem vende serviços a negócios locais (Next.js, TypeScript, Prisma).<br>
 <sub>Diagnostiquei e propus a correção do filtro "só sem site" e do timeout da busca no Google Maps (<a href="https://github.com/matheusmongarde/garimpo/issues/10">issue #10</a> e <a href="https://github.com/matheusmongarde/garimpo/pull/11">PR #11</a>), incorporada na v0.3 (<a href="https://github.com/matheusmongarde/garimpo/pull/12">PR #12</a>) com meu nome nos agradecimentos.</sub>
