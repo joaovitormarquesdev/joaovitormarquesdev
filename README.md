@@ -58,7 +58,7 @@ Gosto de contribuir na comunidade open source: gosto de usar, estudar e melhorar
 
 <br>
 
-<a href="https://github.com/joaovitormarquesdev/bancada"><img src="https://raw.githubusercontent.com/joaovitormarquesdev/bancada/main/public/simbolo.svg" width="56" align="left" hspace="14" alt="Logo da Bancada" /></a>
+<a href="https://github.com/joaovitormarquesdev/bancada"><img src="https://raw.githubusercontent.com/joaovitormarquesdev/bancada/main/public/simbolo.png" width="56" align="left" hspace="14" alt="Logo da Bancada" /></a>
 <a href="https://github.com/joaovitormarquesdev/bancada"><b>Bancada</b></a>: site gratuito de introdução à TI prática para o dia a dia — manutenção de PCs e notebooks, redes, eletrônica básica, comandos e formatação (JavaScript, Three.js, Vite).<br>
 <sub>Projeto meu, open source: junta teoria direta ao ponto, cenas em 3D, simuladores interativos (terminal Windows/Linux, BIOS/UEFI, VLAN, controladora Wi-Fi) e casos reais de diagnóstico para treinar (<a href="https://bancada-three-ebon.vercel.app">site no ar</a>).</sub>
 <br clear="left">
