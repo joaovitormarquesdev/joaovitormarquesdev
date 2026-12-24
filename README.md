@@ -28,6 +28,8 @@ Prazer, me chamo João Vitor Marques. Estudo **Sistemas para Internet** e trabal
 
 Meus projetos nascem de problemas que encontro no dia a dia. O **Bancada** veio da vontade de ajudar quem está começando na área e da dificuldade que é, no início, entender conteúdos e como eles se aplicam no dia a dia. O **Faro** veio de um problema que tinha de prospectar clientes no dia a dia.
 
+Nos meus projetos, trabalho com o ecossistema **JavaScript** e **TypeScript** e utilizo bastante o **SQLite** como banco de dados.
+
 Gosto de projetos open source: uso, estudo o código e colaboro quando encontro algo para melhorar.
 
 <br>
